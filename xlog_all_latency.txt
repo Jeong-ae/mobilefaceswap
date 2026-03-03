@@ -1,0 +1,708 @@
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 168/168 [00:26<00:00,  6.32it/s]
+for this vid, it takes for processing 1 frame: 0.13305280476632203
+for this vid, source landmark processsing time per 1 frame: 0.05725263561722795
+for this vid, unet processsing time per 1 frame: 0.00765835321866549
+for this vid, align processsing time per 1 frame: 0.0009066324967604417
+for this vid, dealign processsing time per 1 frame: 0.06518141193502754
+for processing this vid, it takes: 26.613746404647827
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 173/173 [00:27<00:00,  6.25it/s]
+for this vid, it takes for processing 1 frame: 0.13404577353904987
+for this vid, source landmark processsing time per 1 frame: 0.05839113531441524
+for this vid, unet processsing time per 1 frame: 0.007288401154266007
+for this vid, align processsing time per 1 frame: 0.0009078719150060894
+for this vid, dealign processsing time per 1 frame: 0.0654550352315793
+for processing this vid, it takes: 27.722726345062256
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 169/169 [00:26<00:00,  6.31it/s]
+for this vid, it takes for processing 1 frame: 0.13387001402237836
+for this vid, source landmark processsing time per 1 frame: 0.05842167349422679
+for this vid, unet processsing time per 1 frame: 0.007447666280409869
+for this vid, align processsing time per 1 frame: 0.0009268003351548139
+for this vid, dealign processsing time per 1 frame: 0.06506563214694752
+for processing this vid, it takes: 26.833590507507324
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 160/160 [00:25<00:00,  6.37it/s]
+for this vid, it takes for processing 1 frame: 0.13231698030270406
+for this vid, source landmark processsing time per 1 frame: 0.05740664020088149
+for this vid, unet processsing time per 1 frame: 0.007338226211737402
+for this vid, align processsing time per 1 frame: 0.0009291231262017481
+for this vid, dealign processsing time per 1 frame: 0.06456781914515525
+for processing this vid, it takes: 25.171476125717163
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 110/110 [00:17<00:00,  6.33it/s]
+for this vid, it takes for processing 1 frame: 0.13215716035516412
+for this vid, source landmark processsing time per 1 frame: 0.057070652643839516
+for this vid, unet processsing time per 1 frame: 0.0072689421542055975
+for this vid, align processsing time per 1 frame: 0.000913961513622387
+for this vid, dealign processsing time per 1 frame: 0.06485253626161867
+for processing this vid, it takes: 17.427560567855835
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 147/147 [00:23<00:00,  6.29it/s]
+for this vid, it takes for processing 1 frame: 0.1338995920645224
+for this vid, source landmark processsing time per 1 frame: 0.05827093607670552
+for this vid, unet processsing time per 1 frame: 0.007587513408145389
+for this vid, align processsing time per 1 frame: 0.0009166147257830646
+for this vid, dealign processsing time per 1 frame: 0.06509932795086422
+for processing this vid, it takes: 23.43308925628662
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 104/104 [00:16<00:00,  6.30it/s]
+for this vid, it takes for processing 1 frame: 0.13328909873962402
+for this vid, source landmark processsing time per 1 frame: 0.057860674176897324
+for this vid, unet processsing time per 1 frame: 0.007469572339739119
+for this vid, align processsing time per 1 frame: 0.0009134315309070406
+for this vid, dealign processsing time per 1 frame: 0.06499135153634207
+for processing this vid, it takes: 16.56137752532959
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 116/116 [00:18<00:00,  6.33it/s]
+for this vid, it takes for processing 1 frame: 0.13280682889824239
+for this vid, source landmark processsing time per 1 frame: 0.05782133086114867
+for this vid, unet processsing time per 1 frame: 0.007520804038414588
+for this vid, align processsing time per 1 frame: 0.0009361882495065021
+for this vid, dealign processsing time per 1 frame: 0.06450173793694912
+for processing this vid, it takes: 18.388742685317993
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 104/104 [00:16<00:00,  6.28it/s]
+for this vid, it takes for processing 1 frame: 0.13244311468941825
+for this vid, source landmark processsing time per 1 frame: 0.057186701184227355
+for this vid, unet processsing time per 1 frame: 0.00735358510698591
+for this vid, align processsing time per 1 frame: 0.00092271850222633
+for this vid, dealign processsing time per 1 frame: 0.06485665639241536
+for processing this vid, it takes: 16.58724570274353
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 114/114 [00:17<00:00,  6.37it/s]
+for this vid, it takes for processing 1 frame: 0.13196242788563603
+for this vid, source landmark processsing time per 1 frame: 0.05728097169295601
+for this vid, unet processsing time per 1 frame: 0.006717997011931046
+for this vid, align processsing time per 1 frame: 0.0008942915045696756
+for this vid, dealign processsing time per 1 frame: 0.0650803690371306
+for processing this vid, it takes: 17.970224142074585
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 117/117 [00:18<00:00,  6.45it/s]
+for this vid, it takes for processing 1 frame: 0.13023288573248912
+for this vid, source landmark processsing time per 1 frame: 0.05734401032076043
+for this vid, unet processsing time per 1 frame: 0.0060370392718557585
+for this vid, align processsing time per 1 frame: 0.0009445133855787375
+for this vid, dealign processsing time per 1 frame: 0.06393020840014442
+for processing this vid, it takes: 18.186310052871704
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 116/116 [00:18<00:00,  6.42it/s]
+for this vid, it takes for processing 1 frame: 0.13141392031286517
+for this vid, source landmark processsing time per 1 frame: 0.057895130581325956
+for this vid, unet processsing time per 1 frame: 0.006295479260958158
+for this vid, align processsing time per 1 frame: 0.0009594045133672209
+for this vid, dealign processsing time per 1 frame: 0.06424197172507262
+for processing this vid, it takes: 18.123048543930054
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 131/131 [00:20<00:00,  6.43it/s]
+for this vid, it takes for processing 1 frame: 0.12982227043672043
+for this vid, source landmark processsing time per 1 frame: 0.05732106259374908
+for this vid, unet processsing time per 1 frame: 0.005984055273460619
+for this vid, align processsing time per 1 frame: 0.0008992462447195342
+for this vid, dealign processsing time per 1 frame: 0.06356603268421057
+for processing this vid, it takes: 20.419209480285645
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 146/146 [00:22<00:00,  6.42it/s]
+for this vid, it takes for processing 1 frame: 0.13067363070792892
+for this vid, source landmark processsing time per 1 frame: 0.058199661929591175
+for this vid, unet processsing time per 1 frame: 0.006028574340197505
+for this vid, align processsing time per 1 frame: 0.0009627326005170134
+for this vid, dealign processsing time per 1 frame: 0.0634583972749256
+for processing this vid, it takes: 22.814261198043823
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 124/124 [00:19<00:00,  6.36it/s]
+for this vid, it takes for processing 1 frame: 0.13143604278564452
+for this vid, source landmark processsing time per 1 frame: 0.058222068786621096
+for this vid, unet processsing time per 1 frame: 0.00616447639465332
+for this vid, align processsing time per 1 frame: 0.0009382877349853515
+for this vid, dealign processsing time per 1 frame: 0.0640816535949707
+for processing this vid, it takes: 19.547216415405273
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 119/119 [00:18<00:00,  6.37it/s]
+for this vid, it takes for processing 1 frame: 0.13108832438786824
+for this vid, source landmark processsing time per 1 frame: 0.05839790503184001
+for this vid, unet processsing time per 1 frame: 0.006022908290227254
+for this vid, align processsing time per 1 frame: 0.0009596447149912516
+for this vid, dealign processsing time per 1 frame: 0.06373048027356466
+for processing this vid, it takes: 18.719074964523315
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 131/131 [00:20<00:00,  6.32it/s]
+for this vid, it takes for processing 1 frame: 0.13210202708388818
+for this vid, source landmark processsing time per 1 frame: 0.05882325316920425
+for this vid, unet processsing time per 1 frame: 0.005877480362400864
+for this vid, align processsing time per 1 frame: 0.0008675654729207357
+for this vid, dealign processsing time per 1 frame: 0.06462356538483591
+for processing this vid, it takes: 20.783649444580078
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 132/132 [00:20<00:00,  6.32it/s]
+for this vid, it takes for processing 1 frame: 0.133616232334223
+for this vid, source landmark processsing time per 1 frame: 0.058004640995111684
+for this vid, unet processsing time per 1 frame: 0.007323901456101497
+for this vid, align processsing time per 1 frame: 0.0008962226093263554
+for this vid, dealign processsing time per 1 frame: 0.06542721009792242
+for processing this vid, it takes: 20.936455249786377
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 105/105 [00:16<00:00,  6.37it/s]
+for this vid, it takes for processing 1 frame: 0.1320163663828148
+for this vid, source landmark processsing time per 1 frame: 0.05712349684733265
+for this vid, unet processsing time per 1 frame: 0.007177593573084417
+for this vid, align processsing time per 1 frame: 0.0008655449129500479
+for this vid, dealign processsing time per 1 frame: 0.06488443320652224
+for processing this vid, it takes: 16.540823221206665
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 117/117 [00:18<00:00,  6.36it/s]
+for this vid, it takes for processing 1 frame: 0.1317532870729091
+for this vid, source landmark processsing time per 1 frame: 0.05691501649759584
+for this vid, unet processsing time per 1 frame: 0.00737097101696467
+for this vid, align processsing time per 1 frame: 0.0009042044817391088
+for this vid, dealign processsing time per 1 frame: 0.06450214426396257
+for processing this vid, it takes: 18.449328184127808
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 147/147 [00:23<00:00,  6.34it/s]
+for this vid, it takes for processing 1 frame: 0.1327026180318884
+for this vid, source landmark processsing time per 1 frame: 0.05766588288384515
+for this vid, unet processsing time per 1 frame: 0.007100491910367398
+for this vid, align processsing time per 1 frame: 0.0009135523357906857
+for this vid, dealign processsing time per 1 frame: 0.06502891714508469
+for processing this vid, it takes: 23.23070454597473
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 98/98 [00:15<00:00,  6.33it/s]
+for this vid, it takes for processing 1 frame: 0.13210735176548813
+for this vid, source landmark processsing time per 1 frame: 0.05604450148765487
+for this vid, unet processsing time per 1 frame: 0.007373552129726217
+for this vid, align processsing time per 1 frame: 0.000900119242042002
+for this vid, dealign processsing time per 1 frame: 0.06567588960281526
+for processing this vid, it takes: 15.517129182815552
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 106/106 [00:16<00:00,  6.37it/s]
+for this vid, it takes for processing 1 frame: 0.13234219818471749
+for this vid, source landmark processsing time per 1 frame: 0.05753785427485671
+for this vid, unet processsing time per 1 frame: 0.00703821003994095
+for this vid, align processsing time per 1 frame: 0.0009740669036580024
+for this vid, dealign processsing time per 1 frame: 0.06475481585921528
+for processing this vid, it takes: 16.694036722183228
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 107/107 [00:16<00:00,  6.44it/s]
+for this vid, it takes for processing 1 frame: 0.1296574252623099
+for this vid, source landmark processsing time per 1 frame: 0.05620190832349989
+for this vid, unet processsing time per 1 frame: 0.005838904115888808
+for this vid, align processsing time per 1 frame: 0.0009254614512125651
+for this vid, dealign processsing time per 1 frame: 0.06460203727086385
+for processing this vid, it takes: 16.672994136810303
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 131/131 [00:20<00:00,  6.40it/s]
+for this vid, it takes for processing 1 frame: 0.13050069772835934
+for this vid, source landmark processsing time per 1 frame: 0.056509283455935394
+for this vid, unet processsing time per 1 frame: 0.005852670380563447
+for this vid, align processsing time per 1 frame: 0.0008994485392714992
+for this vid, dealign processsing time per 1 frame: 0.06510914636380745
+for processing this vid, it takes: 20.541996002197266
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 161/161 [00:25<00:00,  6.43it/s]
+for this vid, it takes for processing 1 frame: 0.12972866900173236
+for this vid, source landmark processsing time per 1 frame: 0.057128099747646
+for this vid, unet processsing time per 1 frame: 0.006006521943174762
+for this vid, align processsing time per 1 frame: 0.0009389085534178181
+for this vid, dealign processsing time per 1 frame: 0.06358739623317013
+for processing this vid, it takes: 25.06271457672119
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 179/179 [00:28<00:00,  6.32it/s]
+for this vid, it takes for processing 1 frame: 0.13182965649498835
+for this vid, source landmark processsing time per 1 frame: 0.058200161986880834
+for this vid, unet processsing time per 1 frame: 0.006070327758789062
+for this vid, align processsing time per 1 frame: 0.0009409970707363552
+for this vid, dealign processsing time per 1 frame: 0.064529906378852
+for processing this vid, it takes: 28.39425563812256
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 129/129 [00:20<00:00,  6.45it/s]
+for this vid, it takes for processing 1 frame: 0.1303555286847628
+for this vid, source landmark processsing time per 1 frame: 0.057924296305729796
+for this vid, unet processsing time per 1 frame: 0.00597380858201247
+for this vid, align processsing time per 1 frame: 0.0009246826171875
+for this vid, dealign processsing time per 1 frame: 0.06347055801978478
+for processing this vid, it takes: 20.070874214172363
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 155/155 [00:24<00:00,  6.41it/s]
+for this vid, it takes for processing 1 frame: 0.13051550204937273
+for this vid, source landmark processsing time per 1 frame: 0.057325571011274286
+for this vid, unet processsing time per 1 frame: 0.006032340037517059
+for this vid, align processsing time per 1 frame: 0.0009559240096654647
+for this vid, dealign processsing time per 1 frame: 0.06414179618542011
+for processing this vid, it takes: 24.211537837982178
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 128/128 [00:19<00:00,  6.50it/s]
+for this vid, it takes for processing 1 frame: 0.12893439632977627
+for this vid, source landmark processsing time per 1 frame: 0.05671091042747793
+for this vid, unet processsing time per 1 frame: 0.005857465803161148
+for this vid, align processsing time per 1 frame: 0.0008879779845245125
+for this vid, dealign processsing time per 1 frame: 0.06348361895065899
+for processing this vid, it takes: 19.723482608795166
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 125/125 [00:19<00:00,  6.48it/s]
+for this vid, it takes for processing 1 frame: 0.12863562409839932
+for this vid, source landmark processsing time per 1 frame: 0.05687101492806086
+for this vid, unet processsing time per 1 frame: 0.005883029529026577
+for this vid, align processsing time per 1 frame: 0.0008859577633085705
+for this vid, dealign processsing time per 1 frame: 0.06299604120708648
+for processing this vid, it takes: 19.320536136627197
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 139/139 [00:21<00:00,  6.38it/s]
+for this vid, it takes for processing 1 frame: 0.1299954192978995
+for this vid, source landmark processsing time per 1 frame: 0.057523860250200544
+for this vid, unet processsing time per 1 frame: 0.005958005360194615
+for this vid, align processsing time per 1 frame: 0.000906768866947719
+for this vid, dealign processsing time per 1 frame: 0.0635863048689706
+for processing this vid, it takes: 21.838030576705933
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 165/165 [00:25<00:00,  6.41it/s]
+for this vid, it takes for processing 1 frame: 0.1304046590644193
+for this vid, source landmark processsing time per 1 frame: 0.05726712583059288
+for this vid, unet processsing time per 1 frame: 0.0059291612671082275
+for this vid, align processsing time per 1 frame: 0.0009305003177688783
+for this vid, dealign processsing time per 1 frame: 0.06418490409851074
+for processing this vid, it takes: 25.785543203353882
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 124/124 [00:19<00:00,  6.43it/s]
+for this vid, it takes for processing 1 frame: 0.13017309188842774
+for this vid, source landmark processsing time per 1 frame: 0.05729352569580078
+for this vid, unet processsing time per 1 frame: 0.005904558181762695
+for this vid, align processsing time per 1 frame: 0.0008763885498046875
+for this vid, dealign processsing time per 1 frame: 0.0640864601135254
+for processing this vid, it takes: 19.354989290237427
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 151/151 [00:23<00:00,  6.44it/s]
+for this vid, it takes for processing 1 frame: 0.1295581318830189
+for this vid, source landmark processsing time per 1 frame: 0.057061691033212764
+for this vid, unet processsing time per 1 frame: 0.006101708663137336
+for this vid, align processsing time per 1 frame: 0.0009191757754275674
+for this vid, dealign processsing time per 1 frame: 0.06344826597916453
+for processing this vid, it takes: 23.496195077896118
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 209/209 [00:33<00:00,  6.32it/s]
+for this vid, it takes for processing 1 frame: 0.1309227114632016
+for this vid, source landmark processsing time per 1 frame: 0.057080165545145674
+for this vid, unet processsing time per 1 frame: 0.006073112714858282
+for this vid, align processsing time per 1 frame: 0.0008959338778541201
+for this vid, dealign processsing time per 1 frame: 0.0647877988361177
+for processing this vid, it takes: 33.08941698074341
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 197/197 [00:31<00:00,  6.35it/s]
+for this vid, it takes for processing 1 frame: 0.13067722079729793
+for this vid, source landmark processsing time per 1 frame: 0.057139403892285896
+for this vid, unet processsing time per 1 frame: 0.005903323491414388
+for this vid, align processsing time per 1 frame: 0.0009227136168817077
+for this vid, dealign processsing time per 1 frame: 0.06462012758158674
+for processing this vid, it takes: 31.071789264678955
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 190/190 [00:29<00:00,  6.35it/s]
+for this vid, it takes for processing 1 frame: 0.1317697207965152
+for this vid, source landmark processsing time per 1 frame: 0.05845189344196419
+for this vid, unet processsing time per 1 frame: 0.006047085317641652
+for this vid, align processsing time per 1 frame: 0.0009263160965205488
+for this vid, dealign processsing time per 1 frame: 0.06433908602330073
+for processing this vid, it takes: 29.948193550109863
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 191/191 [00:30<00:00,  6.27it/s]
+for this vid, it takes for processing 1 frame: 0.1309996023774147
+for this vid, source landmark processsing time per 1 frame: 0.05787776783108711
+for this vid, unet processsing time per 1 frame: 0.005904782563447952
+for this vid, align processsing time per 1 frame: 0.0009275302290916443
+for this vid, dealign processsing time per 1 frame: 0.06427294512589772
+for processing this vid, it takes: 30.472289085388184
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 226/226 [00:35<00:00,  6.32it/s]
+for this vid, it takes for processing 1 frame: 0.13037909915268683
+for this vid, source landmark processsing time per 1 frame: 0.05769628995315619
+for this vid, unet processsing time per 1 frame: 0.005962722627076808
+for this vid, align processsing time per 1 frame: 0.0009087886054085215
+for this vid, dealign processsing time per 1 frame: 0.06379230957199299
+for processing this vid, it takes: 35.85370421409607
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 159/159 [00:24<00:00,  6.40it/s]
+for this vid, it takes for processing 1 frame: 0.1309397488832474
+for this vid, source landmark processsing time per 1 frame: 0.057865506410598753
+for this vid, unet processsing time per 1 frame: 0.005985476076602936
+for this vid, align processsing time per 1 frame: 0.0009067371487617492
+for this vid, dealign processsing time per 1 frame: 0.06417137533426284
+for processing this vid, it takes: 24.88033103942871
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 151/151 [00:23<00:00,  6.40it/s]
+for this vid, it takes for processing 1 frame: 0.12995550506993345
+for this vid, source landmark processsing time per 1 frame: 0.056752956227252356
+for this vid, unet processsing time per 1 frame: 0.005840403468985306
+for this vid, align processsing time per 1 frame: 0.0009161171160246196
+for this vid, dealign processsing time per 1 frame: 0.064345530773464
+for processing this vid, it takes: 23.629934072494507
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 176/176 [00:27<00:00,  6.34it/s]
+for this vid, it takes for processing 1 frame: 0.13020067969284488
+for this vid, source landmark processsing time per 1 frame: 0.05692321971311408
+for this vid, unet processsing time per 1 frame: 0.005887045025152002
+for this vid, align processsing time per 1 frame: 0.0008986373405672063
+for this vid, dealign processsing time per 1 frame: 0.06440880743123717
+for processing this vid, it takes: 27.801307916641235
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 205/205 [00:32<00:00,  6.31it/s]
+for this vid, it takes for processing 1 frame: 0.13115186714431615
+for this vid, source landmark processsing time per 1 frame: 0.056749525579433996
+for this vid, unet processsing time per 1 frame: 0.00589632525027377
+for this vid, align processsing time per 1 frame: 0.000933648313133462
+for this vid, dealign processsing time per 1 frame: 0.06546325822478359
+for processing this vid, it takes: 32.509671211242676
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 163/163 [00:25<00:00,  6.38it/s]
+for this vid, it takes for processing 1 frame: 0.13039665396620587
+for this vid, source landmark processsing time per 1 frame: 0.05664204824261549
+for this vid, unet processsing time per 1 frame: 0.005889763192432683
+for this vid, align processsing time per 1 frame: 0.0009331834025499298
+for this vid, dealign processsing time per 1 frame: 0.06480598013575484
+for processing this vid, it takes: 25.56422257423401
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 172/172 [00:26<00:00,  6.38it/s]
+for this vid, it takes for processing 1 frame: 0.13008587622229076
+for this vid, source landmark processsing time per 1 frame: 0.05675777396714756
+for this vid, unet processsing time per 1 frame: 0.0059086201507921165
+for this vid, align processsing time per 1 frame: 0.0009074486749020615
+for this vid, dealign processsing time per 1 frame: 0.06439309037489697
+for processing this vid, it takes: 26.98621702194214
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 191/191 [00:30<00:00,  6.32it/s]
+for this vid, it takes for processing 1 frame: 0.1306763825317224
+for this vid, source landmark processsing time per 1 frame: 0.05694976697365443
+for this vid, unet processsing time per 1 frame: 0.0058766429622968035
+for this vid, align processsing time per 1 frame: 0.0009233107169469198
+for this vid, dealign processsing time per 1 frame: 0.06483510260780652
+for processing this vid, it takes: 30.270057916641235
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 159/159 [00:25<00:00,  6.34it/s]
+for this vid, it takes for processing 1 frame: 0.1299303188920021
+for this vid, source landmark processsing time per 1 frame: 0.057194313406944274
+for this vid, unet processsing time per 1 frame: 0.006064391136169434
+for this vid, align processsing time per 1 frame: 0.0009160637855529785
+for this vid, dealign processsing time per 1 frame: 0.06370005607604981
+for processing this vid, it takes: 25.1493399143219
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 188/188 [00:29<00:00,  6.36it/s]
+for this vid, it takes for processing 1 frame: 0.1300017997701332
+for this vid, source landmark processsing time per 1 frame: 0.05762595726699425
+for this vid, unet processsing time per 1 frame: 0.005997796538014891
+for this vid, align processsing time per 1 frame: 0.0009420397420408864
+for this vid, dealign processsing time per 1 frame: 0.06343054645275943
+for processing this vid, it takes: 29.628132581710815
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 139/139 [00:21<00:00,  6.43it/s]
+for this vid, it takes for processing 1 frame: 0.13084827150617326
+for this vid, source landmark processsing time per 1 frame: 0.05737769092832293
+for this vid, unet processsing time per 1 frame: 0.006095441750117711
+for this vid, align processsing time per 1 frame: 0.0008740254810878209
+for this vid, dealign processsing time per 1 frame: 0.06451018026896886
+for processing this vid, it takes: 21.667476415634155
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 138/138 [00:21<00:00,  6.40it/s]
+for this vid, it takes for processing 1 frame: 0.1303845172305759
+for this vid, source landmark processsing time per 1 frame: 0.056897813467670685
+for this vid, unet processsing time per 1 frame: 0.005950317108373848
+for this vid, align processsing time per 1 frame: 0.0009513038525478445
+for this vid, dealign processsing time per 1 frame: 0.06453305868793735
+for processing this vid, it takes: 21.641736268997192
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 143/143 [00:21<00:00,  6.50it/s]
+for this vid, it takes for processing 1 frame: 0.12972644799285465
+for this vid, source landmark processsing time per 1 frame: 0.05590865181552039
+for this vid, unet processsing time per 1 frame: 0.005867623620563083
+for this vid, align processsing time per 1 frame: 0.0009361108144124349
+for this vid, dealign processsing time per 1 frame: 0.06489664481745826
+for processing this vid, it takes: 22.048948049545288
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 144/144 [00:21<00:00,  6.56it/s]
+for this vid, it takes for processing 1 frame: 0.12865470195638723
+for this vid, source landmark processsing time per 1 frame: 0.05599470960682836
+for this vid, unet processsing time per 1 frame: 0.00581228650849441
+for this vid, align processsing time per 1 frame: 0.0009177914981184335
+for this vid, dealign processsing time per 1 frame: 0.06382608906976107
+for processing this vid, it takes: 22.010449171066284
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 238/238 [00:37<00:00,  6.42it/s]
+for this vid, it takes for processing 1 frame: 0.13060861751125447
+for this vid, source landmark processsing time per 1 frame: 0.05756313730982058
+for this vid, unet processsing time per 1 frame: 0.005932774005075877
+for this vid, align processsing time per 1 frame: 0.000925836203986132
+for this vid, dealign processsing time per 1 frame: 0.06413800746327165
+for processing this vid, it takes: 37.1277801990509
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 177/177 [00:27<00:00,  6.42it/s]
+for this vid, it takes for processing 1 frame: 0.1304784504215369
+for this vid, source landmark processsing time per 1 frame: 0.05715968635644805
+for this vid, unet processsing time per 1 frame: 0.006007692787084687
+for this vid, align processsing time per 1 frame: 0.0009348352303665676
+for this vid, dealign processsing time per 1 frame: 0.06427638316422365
+for processing this vid, it takes: 27.619213581085205
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 162/162 [00:25<00:00,  6.34it/s]
+for this vid, it takes for processing 1 frame: 0.13030851106702185
+for this vid, source landmark processsing time per 1 frame: 0.05619595826037822
+for this vid, unet processsing time per 1 frame: 0.005873585039852587
+for this vid, align processsing time per 1 frame: 0.0009132718747378859
+for this vid, dealign processsing time per 1 frame: 0.06517173322431881
+for processing this vid, it takes: 25.616522550582886
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 166/166 [00:26<00:00,  6.37it/s]
+for this vid, it takes for processing 1 frame: 0.13051286857285185
+for this vid, source landmark processsing time per 1 frame: 0.0568053979359701
+for this vid, unet processsing time per 1 frame: 0.005953327624383801
+for this vid, align processsing time per 1 frame: 0.0009076109903301307
+for this vid, dealign processsing time per 1 frame: 0.06475442326711324
+for processing this vid, it takes: 26.133783102035522
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 130/130 [00:20<00:00,  6.38it/s]
+for this vid, it takes for processing 1 frame: 0.1294033509174376
+for this vid, source landmark processsing time per 1 frame: 0.05649195918600068
+for this vid, unet processsing time per 1 frame: 0.005865166205486268
+for this vid, align processsing time per 1 frame: 0.0009186413451915479
+for this vid, dealign processsing time per 1 frame: 0.06400241196610545
+for processing this vid, it takes: 20.426244974136353
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 122/122 [00:18<00:00,  6.43it/s]
+for this vid, it takes for processing 1 frame: 0.1295046980788068
+for this vid, source landmark processsing time per 1 frame: 0.05672242583298102
+for this vid, unet processsing time per 1 frame: 0.005890357785108612
+for this vid, align processsing time per 1 frame: 0.0008949438730875651
+for this vid, dealign processsing time per 1 frame: 0.06390910613827588
+for processing this vid, it takes: 19.039291381835938
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 127/127 [00:19<00:00,  6.38it/s]
+for this vid, it takes for processing 1 frame: 0.12994339875876904
+for this vid, source landmark processsing time per 1 frame: 0.056871652603149414
+for this vid, unet processsing time per 1 frame: 0.0059840139001607895
+for this vid, align processsing time per 1 frame: 0.0009216032922267914
+for this vid, dealign processsing time per 1 frame: 0.06410057842731476
+for processing this vid, it takes: 19.967015504837036
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 125/125 [00:19<00:00,  6.47it/s]
+for this vid, it takes for processing 1 frame: 0.12920356553698342
+for this vid, source landmark processsing time per 1 frame: 0.05585973035721552
+for this vid, unet processsing time per 1 frame: 0.005880967019096253
+for this vid, align processsing time per 1 frame: 0.0008978162493024554
+for this vid, dealign processsing time per 1 frame: 0.06443189439319429
+for processing this vid, it takes: 19.373847484588623
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 137/137 [00:21<00:00,  6.41it/s]
+for this vid, it takes for processing 1 frame: 0.12948144173276596
+for this vid, source landmark processsing time per 1 frame: 0.05736372436302296
+for this vid, unet processsing time per 1 frame: 0.005893942238628
+for this vid, align processsing time per 1 frame: 0.0009061823720517366
+for this vid, dealign processsing time per 1 frame: 0.06331804697064386
+for processing this vid, it takes: 21.420601844787598
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 184/184 [00:28<00:00,  6.36it/s]
+for this vid, it takes for processing 1 frame: 0.13013502842671162
+for this vid, source landmark processsing time per 1 frame: 0.05719430253312394
+for this vid, unet processsing time per 1 frame: 0.005972708882512273
+for this vid, align processsing time per 1 frame: 0.0009139408936371674
+for this vid, dealign processsing time per 1 frame: 0.06399111103367161
+for processing this vid, it takes: 28.946640729904175
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 181/181 [00:28<00:00,  6.32it/s]
+for this vid, it takes for processing 1 frame: 0.1303042762882107
+for this vid, source landmark processsing time per 1 frame: 0.05701766564295842
+for this vid, unet processsing time per 1 frame: 0.005926264511359917
+for this vid, align processsing time per 1 frame: 0.0009432651184417389
+for this vid, dealign processsing time per 1 frame: 0.06430900489890969
+for processing this vid, it takes: 28.659494876861572
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 168/168 [00:26<00:00,  6.35it/s]
+for this vid, it takes for processing 1 frame: 0.1312654526275996
+for this vid, source landmark processsing time per 1 frame: 0.05786037727220524
+for this vid, unet processsing time per 1 frame: 0.006103770972708979
+for this vid, align processsing time per 1 frame: 0.0009198231104562974
+for this vid, dealign processsing time per 1 frame: 0.06429322654678976
+for processing this vid, it takes: 26.48607873916626
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 191/191 [00:30<00:00,  6.36it/s]
+for this vid, it takes for processing 1 frame: 0.1297296149035295
+for this vid, source landmark processsing time per 1 frame: 0.056901934246222176
+for this vid, unet processsing time per 1 frame: 0.005896120021740596
+for this vid, align processsing time per 1 frame: 0.000929969052473704
+for this vid, dealign processsing time per 1 frame: 0.06394594783584277
+for processing this vid, it takes: 30.07144284248352
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 173/173 [00:27<00:00,  6.37it/s]
+for this vid, it takes for processing 1 frame: 0.1304675285843597
+for this vid, source landmark processsing time per 1 frame: 0.057944189543011546
+for this vid, unet processsing time per 1 frame: 0.005964587474691457
+for this vid, align processsing time per 1 frame: 0.0009141050536057044
+for this vid, dealign processsing time per 1 frame: 0.06362287888581726
+for processing this vid, it takes: 27.184985637664795
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 203/203 [00:31<00:00,  6.41it/s]
+for this vid, it takes for processing 1 frame: 0.13178249433928846
+for this vid, source landmark processsing time per 1 frame: 0.05853532342349782
+for this vid, unet processsing time per 1 frame: 0.0060192159577911976
+for this vid, align processsing time per 1 frame: 0.0009185589996038698
+for this vid, dealign processsing time per 1 frame: 0.0642813432450388
+for processing this vid, it takes: 31.729100942611694
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 203/203 [00:38<00:00,  5.29it/s]
+for this vid, it takes for processing 1 frame: 0.12945264811609306
+for this vid, source landmark processsing time per 1 frame: 0.057102770197625254
+for this vid, unet processsing time per 1 frame: 0.005759825893476897
+for this vid, align processsing time per 1 frame: 0.0008759346662783155
+for this vid, dealign processsing time per 1 frame: 0.06372811396916707
+for processing this vid, it takes: 38.44366812705994
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 177/177 [00:27<00:00,  6.43it/s]
+for this vid, it takes for processing 1 frame: 0.13029644194613682
+for this vid, source landmark processsing time per 1 frame: 0.057687705822205275
+for this vid, unet processsing time per 1 frame: 0.006161384368210696
+for this vid, align processsing time per 1 frame: 0.0009336699260754531
+for this vid, dealign processsing time per 1 frame: 0.06347121683399329
+for processing this vid, it takes: 27.609089136123657
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 153/153 [00:23<00:00,  6.39it/s]
+for this vid, it takes for processing 1 frame: 0.12940219934884603
+for this vid, source landmark processsing time per 1 frame: 0.057266342175471316
+for this vid, unet processsing time per 1 frame: 0.006081192524402173
+for this vid, align processsing time per 1 frame: 0.0009210233564500684
+for this vid, dealign processsing time per 1 frame: 0.06306413086977872
+for processing this vid, it takes: 24.00459575653076
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 209/209 [00:32<00:00,  6.43it/s]
+for this vid, it takes for processing 1 frame: 0.1296315760839553
+for this vid, source landmark processsing time per 1 frame: 0.057160202662150064
+for this vid, unet processsing time per 1 frame: 0.006083844956897554
+for this vid, align processsing time per 1 frame: 0.0009028854824247814
+for this vid, dealign processsing time per 1 frame: 0.06339563188098726
+for processing this vid, it takes: 32.55934166908264
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 168/168 [00:26<00:00,  6.36it/s]
+for this vid, it takes for processing 1 frame: 0.13040135315889437
+for this vid, source landmark processsing time per 1 frame: 0.05660063416294798
+for this vid, unet processsing time per 1 frame: 0.005883552618986051
+for this vid, align processsing time per 1 frame: 0.0009468913783688517
+for this vid, dealign processsing time per 1 frame: 0.06488232358672916
+for processing this vid, it takes: 26.4723002910614
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 160/160 [00:24<00:00,  6.44it/s]
+for this vid, it takes for processing 1 frame: 0.12956743506911378
+for this vid, source landmark processsing time per 1 frame: 0.05698699092272646
+for this vid, unet processsing time per 1 frame: 0.005923595487701227
+for this vid, align processsing time per 1 frame: 0.0008941422338071077
+for this vid, dealign processsing time per 1 frame: 0.06373697334194775
+for processing this vid, it takes: 24.911975383758545
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 167/167 [00:25<00:00,  6.45it/s]
+for this vid, it takes for processing 1 frame: 0.12918277581532797
+for this vid, source landmark processsing time per 1 frame: 0.05636174763951983
+for this vid, unet processsing time per 1 frame: 0.0058705295835222516
+for this vid, align processsing time per 1 frame: 0.0009307733603886195
+for this vid, dealign processsing time per 1 frame: 0.06391972161474682
+for processing this vid, it takes: 25.945212364196777
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 241/241 [00:37<00:00,  6.38it/s]
+for this vid, it takes for processing 1 frame: 0.12966141326368347
+for this vid, source landmark processsing time per 1 frame: 0.05749681468837518
+for this vid, unet processsing time per 1 frame: 0.005962195475239399
+for this vid, align processsing time per 1 frame: 0.0009242089326716652
+for this vid, dealign processsing time per 1 frame: 0.06328111739198039
+for processing this vid, it takes: 37.82153272628784
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 186/186 [00:29<00:00,  6.33it/s]
+for this vid, it takes for processing 1 frame: 0.13159913047749727
+for this vid, source landmark processsing time per 1 frame: 0.05795477035848852
+for this vid, unet processsing time per 1 frame: 0.0061632044175091915
+for this vid, align processsing time per 1 frame: 0.0009050445760635131
+for this vid, dealign processsing time per 1 frame: 0.06455807889846557
+for processing this vid, it takes: 29.446927309036255
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 170/170 [00:26<00:00,  6.42it/s]
+for this vid, it takes for processing 1 frame: 0.12976514805130093
+for this vid, source landmark processsing time per 1 frame: 0.05717581057409097
+for this vid, unet processsing time per 1 frame: 0.005848416110925507
+for this vid, align processsing time per 1 frame: 0.0008884354641563014
+for this vid, dealign processsing time per 1 frame: 0.0638770346055951
+for processing this vid, it takes: 26.533697843551636
+ 68%|███████████████████████████████████████████████████████████████████████████████████████████████████▎                                             | 126/184 [00:19<00:09,  6.19it/s]**** No Face Detect Error ****
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 184/184 [00:28<00:00,  6.43it/s]
+for this vid, it takes for processing 1 frame: 0.13065714939780856
+for this vid, source landmark processsing time per 1 frame: 0.057870547408642975
+for this vid, unet processsing time per 1 frame: 0.006122183540593023
+for this vid, align processsing time per 1 frame: 0.0009280209955961808
+for this vid, dealign processsing time per 1 frame: 0.06407251047051471
+for processing this vid, it takes: 28.661349058151245
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 212/212 [00:33<00:00,  6.34it/s]
+for this vid, it takes for processing 1 frame: 0.13145936486866552
+for this vid, source landmark processsing time per 1 frame: 0.05796561218763181
+for this vid, unet processsing time per 1 frame: 0.006069768762364634
+for this vid, align processsing time per 1 frame: 0.0009461221560625963
+for this vid, dealign processsing time per 1 frame: 0.06443576745583977
+for processing this vid, it takes: 33.483643770217896
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 203/203 [00:31<00:00,  6.43it/s]
+for this vid, it takes for processing 1 frame: 0.13026782694984884
+for this vid, source landmark processsing time per 1 frame: 0.05737799172307931
+for this vid, unet processsing time per 1 frame: 0.005935630377601175
+for this vid, align processsing time per 1 frame: 0.0009072995653339461
+for this vid, dealign processsing time per 1 frame: 0.06398782426235723
+for processing this vid, it takes: 31.636117696762085
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 182/182 [00:28<00:00,  6.43it/s]
+for this vid, it takes for processing 1 frame: 0.12930306450265353
+for this vid, source landmark processsing time per 1 frame: 0.05714228635277253
+for this vid, unet processsing time per 1 frame: 0.006008625030517578
+for this vid, align processsing time per 1 frame: 0.0009142753205012754
+for this vid, dealign processsing time per 1 frame: 0.06319517255480823
+for processing this vid, it takes: 28.366292238235474
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 166/166 [00:25<00:00,  6.40it/s]
+for this vid, it takes for processing 1 frame: 0.1311235970365787
+for this vid, source landmark processsing time per 1 frame: 0.058522271538922886
+for this vid, unet processsing time per 1 frame: 0.006049590196438179
+for this vid, align processsing time per 1 frame: 0.0009053238851581505
+for this vid, dealign processsing time per 1 frame: 0.06363701963139151
+for processing this vid, it takes: 26.007586240768433
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 123/123 [00:19<00:00,  6.42it/s]
+for this vid, it takes for processing 1 frame: 0.1297473984379922
+for this vid, source landmark processsing time per 1 frame: 0.057598227454769994
+for this vid, unet processsing time per 1 frame: 0.005859963355525848
+for this vid, align processsing time per 1 frame: 0.0008995417625673356
+for this vid, dealign processsing time per 1 frame: 0.06336963753546437
+for processing this vid, it takes: 19.208338737487793
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 149/149 [00:23<00:00,  6.35it/s]
+for this vid, it takes for processing 1 frame: 0.13056994279225667
+for this vid, source landmark processsing time per 1 frame: 0.05741237640380859
+for this vid, unet processsing time per 1 frame: 0.005949872334798177
+for this vid, align processsing time per 1 frame: 0.0008982117970784505
+for this vid, dealign processsing time per 1 frame: 0.06422859032948812
+for processing this vid, it takes: 23.492937803268433
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 216/216 [00:33<00:00,  6.38it/s]
+for this vid, it takes for processing 1 frame: 0.13049333985500072
+for this vid, source landmark processsing time per 1 frame: 0.05752389881468039
+for this vid, unet processsing time per 1 frame: 0.005919388362339565
+for this vid, align processsing time per 1 frame: 0.0008860436452698598
+for this vid, dealign processsing time per 1 frame: 0.06417377863062142
+for processing this vid, it takes: 33.909621715545654
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 168/168 [00:26<00:00,  6.41it/s]
+for this vid, it takes for processing 1 frame: 0.1301259444310115
+for this vid, source landmark processsing time per 1 frame: 0.05765261593655016
+for this vid, unet processsing time per 1 frame: 0.0060329437255859375
+for this vid, align processsing time per 1 frame: 0.0009197836091532509
+for this vid, dealign processsing time per 1 frame: 0.06348702752378566
+for processing this vid, it takes: 26.26684594154358
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 147/147 [00:23<00:00,  6.39it/s]
+for this vid, it takes for processing 1 frame: 0.131034572382231
+for this vid, source landmark processsing time per 1 frame: 0.058116321628158156
+for this vid, unet processsing time per 1 frame: 0.006114408776566789
+for this vid, align processsing time per 1 frame: 0.0009270793682820088
+for this vid, dealign processsing time per 1 frame: 0.06389067624066327
+for processing this vid, it takes: 23.07754921913147
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 187/187 [00:29<00:00,  6.44it/s]
+for this vid, it takes for processing 1 frame: 0.12986755244275358
+for this vid, source landmark processsing time per 1 frame: 0.05673387075992341
+for this vid, unet processsing time per 1 frame: 0.0058839803046368535
+for this vid, align processsing time per 1 frame: 0.0008892645227148178
+for this vid, dealign processsing time per 1 frame: 0.06428289920725722
+for processing this vid, it takes: 29.078853130340576
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 195/195 [00:30<00:00,  6.39it/s]
+for this vid, it takes for processing 1 frame: 0.13061976676084558
+for this vid, source landmark processsing time per 1 frame: 0.05767531662571187
+for this vid, unet processsing time per 1 frame: 0.005989258386650864
+for this vid, align processsing time per 1 frame: 0.0009176086406318508
+for this vid, dealign processsing time per 1 frame: 0.06400559021502125
+for processing this vid, it takes: 30.575948476791382
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 138/138 [00:21<00:00,  6.49it/s]
+for this vid, it takes for processing 1 frame: 0.1284907292976654
+for this vid, source landmark processsing time per 1 frame: 0.05646222100841056
+for this vid, unet processsing time per 1 frame: 0.005776369314399555
+for this vid, align processsing time per 1 frame: 0.0008600478549655393
+for this vid, dealign processsing time per 1 frame: 0.06337601332355747
+for processing this vid, it takes: 21.31163787841797
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 127/127 [00:20<00:00,  6.35it/s]
+for this vid, it takes for processing 1 frame: 0.13032077811658382
+for this vid, source landmark processsing time per 1 frame: 0.056757960468530655
+for this vid, unet processsing time per 1 frame: 0.005907321348786354
+for this vid, align processsing time per 1 frame: 0.0009188968688249588
+for this vid, dealign processsing time per 1 frame: 0.06463084742426872
+for processing this vid, it takes: 20.07243323326111
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 111/111 [00:17<00:00,  6.47it/s]
+for this vid, it takes for processing 1 frame: 0.12934317120483943
+for this vid, source landmark processsing time per 1 frame: 0.056979360324995856
+for this vid, unet processsing time per 1 frame: 0.005950891545840672
+for this vid, align processsing time per 1 frame: 0.0009168790919440133
+for this vid, dealign processsing time per 1 frame: 0.06341988061155591
+for processing this vid, it takes: 17.205655574798584
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 137/137 [00:21<00:00,  6.39it/s]
+for this vid, it takes for processing 1 frame: 0.13004871382229571
+for this vid, source landmark processsing time per 1 frame: 0.057738634123318436
+for this vid, unet processsing time per 1 frame: 0.005995741788891779
+for this vid, align processsing time per 1 frame: 0.000925518464351046
+for this vid, dealign processsing time per 1 frame: 0.06332210699717204
+for processing this vid, it takes: 21.500893115997314
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 124/124 [00:19<00:00,  6.42it/s]
+for this vid, it takes for processing 1 frame: 0.12907066535949707
+for this vid, source landmark processsing time per 1 frame: 0.057279720306396484
+for this vid, unet processsing time per 1 frame: 0.005801225662231445
+for this vid, align processsing time per 1 frame: 0.0008745288848876953
+for this vid, dealign processsing time per 1 frame: 0.06311049079895019
+for processing this vid, it takes: 19.402581453323364
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 144/144 [00:22<00:00,  6.46it/s]
+for this vid, it takes for processing 1 frame: 0.12938299014650542
+for this vid, source landmark processsing time per 1 frame: 0.05669557308328563
+for this vid, unet processsing time per 1 frame: 0.005897653513941272
+for this vid, align processsing time per 1 frame: 0.0009039714418608567
+for this vid, dealign processsing time per 1 frame: 0.06376032664858061
+for processing this vid, it takes: 22.345394611358643
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 179/179 [00:28<00:00,  6.35it/s]
+for this vid, it takes for processing 1 frame: 0.1302927467558119
+for this vid, source landmark processsing time per 1 frame: 0.057021184762318926
+for this vid, unet processsing time per 1 frame: 0.005861911508772109
+for this vid, align processsing time per 1 frame: 0.0008945200178358289
+for this vid, dealign processsing time per 1 frame: 0.0644184774822659
+for processing this vid, it takes: 28.211462259292603
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 157/157 [00:24<00:00,  6.40it/s]
+for this vid, it takes for processing 1 frame: 0.12870173212848132
+for this vid, source landmark processsing time per 1 frame: 0.05698835698864128
+for this vid, unet processsing time per 1 frame: 0.005829725084425528
+for this vid, align processsing time per 1 frame: 0.0008735520930229863
+for this vid, dealign processsing time per 1 frame: 0.06301798699777338
+for processing this vid, it takes: 24.589882850646973
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 188/188 [00:29<00:00,  6.44it/s]
+for this vid, it takes for processing 1 frame: 0.1295499637644127
+for this vid, source landmark processsing time per 1 frame: 0.057106989401358145
+for this vid, unet processsing time per 1 frame: 0.00604967717771177
+for this vid, align processsing time per 1 frame: 0.0009353854668834222
+for this vid, dealign processsing time per 1 frame: 0.06337812968662807
+for processing this vid, it takes: 29.2571804523468
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 126/126 [00:19<00:00,  6.42it/s]
+for this vid, it takes for processing 1 frame: 0.12934008170300582
+for this vid, source landmark processsing time per 1 frame: 0.05686128796554926
+for this vid, unet processsing time per 1 frame: 0.005917138002050204
+for this vid, align processsing time per 1 frame: 0.000912713253591943
+for this vid, dealign processsing time per 1 frame: 0.06363738240219477
+for processing this vid, it takes: 19.662904024124146
+total_latency: 2466.2428874969482
+average_latency: 24.662428874969482
+average secondperframe: 0.130610413889665
+average source landmark extract time: 0.05730124619265127
+average unet processing time: 0.006176429593327046
+average align processing time: 0.0009152063260670218
+average dealign processing time: 0.0641721459703521
